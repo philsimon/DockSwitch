@@ -2,6 +2,8 @@
 
 A small macOS menu bar app that shows or hides the Dock with one switch.
 
+<img src="docs/menu.png" width="222" alt="The Dock Switch menu, showing the Dock switch, the Open at login checkbox, and the Quit button">
+
 ## How It Works
 
 Click the menu bar icon and flip the Dock switch:
